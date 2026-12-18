@@ -1,0 +1,21 @@
+YouTube MultiScreen Pro 2.4 Universal - GÓI MÃ NGUỒN (CHƯA BIÊN DỊCH)
+
+1. Giữ an toàn issuer_private.pem trên Windows, KHÔNG tải lên GitHub. Gói này không chứa private key.
+2. Tải mã nguồn này lên repository GitHub, giữ nguyên cấu trúc thư mục.
+3. Actions > Build macOS Universal 2.4 PKG > Run workflow.
+4. Nếu Actions báo xanh, tải Artifact YouTubeMultiScreenPro-2-4-Universal-PKG và giải nén để lấy .pkg.
+5. Kiểm tra trên máy Mac Intel và Apple Silicon trước khi chia sẻ cho khách.
+
+CẬP NHẬT:
+- Universal: x86_64 + arm64, mục tiêu macOS 12 trở lên.
+- Danh sách bài hát hiển thị ảnh đại diện YouTube (cần Internet để tải thumbnail); MP4 dùng icon tệp.
+- Trình duyệt YouTube trong máy điều khiển mặc định tắt tiếng. Nút ÂM THANH MAC: BẬT/TẮT bật lại khi cần. Âm lượng TV có thanh riêng.
+- Phụ đề YouTube mặc định tắt (cc_load_policy=0 và cố gắng tắt module captions). Không xóa được chữ được ghép cứng vào video.
+- Giới thiệu: YouTube Vi Tính Trinh Núi Sập, Facebook chưa có URL, Zalo 0939 953988.
+- Giữ xác thực KEY offline bằng public key của bản 2.3; không phát hành private key.
+
+GIỚI HẠN:
+- Chưa thể biên dịch hoặc thử nghiệm ứng dụng macOS trong môi trường hiện tại. Chỉ xác nhận mã nguồn đã được đóng gói.
+- Video YouTube phụ thuộc chính sách YouTube, quyền nhúng và cách YouTube quản lý phụ đề.
+- Âm thanh hiệu ứng sân khấu vẫn đi theo thiết bị xuất âm thanh hệ thống macOS; không có bộ định tuyến audio riêng.
+- Bộ cài PKG tạo qua Actions chưa ký Developer ID/chưa notarize; Gatekeeper có thể cảnh báo.

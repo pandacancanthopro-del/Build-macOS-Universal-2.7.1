@@ -1,0 +1,9 @@
+YouTube MultiScreen Pro macOS 2.2 - Monterey Intel
+- Kích hoạt KEY offline gắn mã máy, xác minh Ed25519, không có private key trong ứng dụng.
+- TV YouTube: yêu cầu tắt phụ đề mặc định bằng cc_load_policy=0 và unloadModule captions. Phụ đề cứng không thể tắt; hành vi thực tế phụ thuộc YouTube.
+- Lỗi nhúng 101/150: hiển thị thông báo và cho phép mở YouTube chính thức; không vượt hạn chế chủ sở hữu.
+- Lỗi 153: báo thông tin HTTP Referer, không tự nhận là đã khắc phục.
+- Mục tiêu macOS 12+, Intel x86_64.
+- Để biên dịch: upload mã nguồn vào GitHub repo, đảm bảo .github/workflows được upload; chạy Actions.
+- Chưa biên dịch/test trên macOS trong môi trường này; phải xác minh kết quả GitHub Actions.
+- File tạo KEY được cung cấp riêng, không đưa lên GitHub.

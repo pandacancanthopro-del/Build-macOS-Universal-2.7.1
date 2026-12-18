@@ -1,0 +1,11 @@
+BẢN BUILD 3 — ĐÃ KIỂM TRA CÚ PHÁP SWIFT TRÊN LINUX (CHƯA BIÊN DỊCH MACOS)
+
+1. Vào GitHub repository > Code > Add file > Upload files.
+2. Kéo TOÀN BỘ NỘI DUNG trong thư mục này (kể cả .github ẩn) vào GitHub; thay thế các tệp cũ nếu được hỏi.
+3. Chú ý: GitHub giao diện web KHÔNG cho ghi đè tệp trùng tên bằng upload trong một số trường hợp. Cách chắc chắn: tạo repository MỚI, kéo toàn bộ nội dung thư mục này vào thư mục gốc rồi Commit changes.
+4. Vào Actions > Build macOS Intel PKG > Run workflow.
+5. Nếu xanh, vào Artifacts tải PKG. Nếu đỏ, mở job build và gửi nguyên văn dòng error:.
+
+Các sửa đổi: NSWindow.init chỉ dùng 4 tham số; dùng UniformTypeIdentifiers cho NSOpenPanel; bổ sung kiểm tra parse Swift, plist và kiến trúc Intel x86_64.
+
+CHƯA ĐẢM BẢO: Swift AppKit/WebKit trên macOS có thể còn lỗi biên dịch/logic; ứng dụng Alpha chưa đầy đủ như Windows; PKG chưa ký Developer ID, có thể bị Gatekeeper cảnh báo.

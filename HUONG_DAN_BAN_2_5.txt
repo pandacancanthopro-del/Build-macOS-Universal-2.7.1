@@ -1,0 +1,20 @@
+YOUTUBE MULTISCREEN PRO 2.5 UNIVERSAL — MA NGUON
+
+NANG CAP TU BAN 2.4:
+1. Them nut '▶ PHAT HIEU UNG DA CHON' ben canh danh sach chon hieu ung. Nut hieu ung nhanh van giu nguyen.
+2. Keo tha link YouTube hoac file MP3/M4A/AAC/WAV/AIFF/MP4/MOV/M4V tu Finder vao danh sach cho.
+3. Keo hang trong danh sach de doi thu tu. Co nut '+ FILE NHAC/VIDEO' chon nhieu tep.
+4. Giu nguyen co che kich hoat offline, thumbnail, am thanh mac mac dinh tat, TV, phu de va giao dien chinh.
+5. Workflow dong goi sua loi kiem tra lipo bang 'lipo -archs'.
+
+TAO PKG:
+- Dua toan bo noi dung ZIP vao GitHub repo (giu nguyen .github/workflows).
+- Actions -> Build macOS Universal 2.5 PKG -> Run workflow.
+- Tai artifact chua file PKG.
+- Neu dung workflow main.yml cu thi cap nhat no hoac xoa de tranh chay 2 workflow trung nhau.
+
+GIOI HAN:
+- Chua bien dich/kiem thu tren macOS trong moi truong nay. Neu Actions bao loi, gui log.
+- Link YouTube phai la link video cu the; chuoi tim kiem khong duoc nhan.
+- File nhac chi phat duoc neu trinh phat AVPlayer trong ung dung ho tro loai file do.
+- Khong dua issuer_private.pem vao GitHub hay goi phat hanh.
