@@ -1,0 +1,38 @@
+name: Build macOS Universal Legacy 2.7.1 PKG
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-15-intel
+    timeout-minutes: 40
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build Universal
+        run: |
+          chmod +x build-macos.sh
+          CI=true ./build-macos.sh
+
+      - name: Package
+        run: |
+          set -euo pipefail
+          APP="build/YouTube MultiScreen Pro.app"
+          lipo -info "$APP/Contents/MacOS/YouTubeMultiScreenPro"
+          plutil -lint "$APP/Contents/Info.plist"
+          mkdir -p pkgroot/Applications dist
+          ditto "$APP" "pkgroot/Applications/YouTube MultiScreen Pro.app"
+          pkgbuild --root pkgroot --identifier vn.vitinhtrinhnuisap.youtubemultiscreen.pkg --version 2.7.1 --install-location / "dist/YouTubeMultiScreenPro_2_7_1_Universal_Legacy.pkg"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: YouTubeMultiScreenPro-2-7-1-Universal-Legacy-PKG
+          path: dist/*.pkg
+          if-no-files-found: error
